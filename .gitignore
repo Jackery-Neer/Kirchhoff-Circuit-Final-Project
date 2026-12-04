@@ -1,0 +1,11 @@
+# Build output
+a.out
+*.o
+*.exe
+*.dSYM/
+build/
+
+# Editor / OS files
+.vscode/
+.vs/
+.DS_Store
